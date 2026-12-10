@@ -14,7 +14,6 @@ export function renderTasks(
     taskList.innerHTML = "";
 
     if (tasks.length === 0) {
-        taskList.textContent = "No tasks found. Add a new task!";
         return;
     }
 
