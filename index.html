@@ -115,6 +115,19 @@
 
                 <button type="submit" class="button">Add Task</button>
             </form>
+            <div id="loading-message" class="loading-message" hidden>
+                Loading tasks...
+            </div>
+
+            <div id="error-message" class="error-message" hidden>
+                <p>Something went wrong. Please try again.</p>
+                <button id="retry-button" type="button">Retry</button>
+            </div>
+
+            <div id="empty-message" class="empty-message" hidden>
+                No tasks found.
+            </div>
+
             <div class="task-list"></div>
         </section>
 
