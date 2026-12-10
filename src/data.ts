@@ -1,32 +1,30 @@
-export const initialTasks = [
+import type { Task } from "./types";
+
+export const initialTasks: Task[] = [
     {
         id: 1,
-        title: "Completed JavaScript project",
+        title: "Complete JavaScript homework",
         category: "Study",
         completed: false
     },
-
     {
         id: 2,
-        tittle: "Read a book",
+        title: "Read a book",
         category: "Personal",
         completed: false
     },
-
     {
         id: 3,
-        tittle: "Prepare project presentation",
+        title: "Prepare project presentation",
         category: "Work",
         completed: true
     },
-
     {
         id: 4,
-        title: "Practice coding challenges",
+        title: "Practice English",
         category: "Study",
         completed: false
     },
-
     {
         id: 5,
         title: "Go shopping",

@@ -1,5 +1,15 @@
-export function renderTasks(tasks, onToggle, onDelete) {
+import type { Task } from "./types";
+
+export function renderTasks(
+    tasks: Task[],
+    onToggle: (id: number) => void,
+    onDelete: (id: number) => void
+): void {
     const taskList = document.querySelector(".task-list");
+
+    if (!taskList) {
+        return;
+    }
 
     taskList.innerHTML = "";
 
@@ -8,7 +18,7 @@ export function renderTasks(tasks, onToggle, onDelete) {
         return;
     }
 
-    tasks.forEach(task => {
+    tasks.forEach((task) => {
         const taskElement = document.createElement("div");
         taskElement.classList.add("task");
 
